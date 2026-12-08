@@ -1,7 +1,7 @@
 <!-- ✨ Profile README — Aria (ImAlfoitoo) ✨ -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00B4D8&height=220&section=header&text=Hi%2C%20I%27m%20Aria&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Software%20%26%20Web%20Developer%20%E2%80%A2%20Designer&descAlignY=62&descSize=16" alt="banner" />
+  <img width="100%" src="./banner.svg" alt="Aria — Software & Web Developer" />
 </p>
 
 <p align="center">

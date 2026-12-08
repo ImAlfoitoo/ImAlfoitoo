@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C5CE7"/>
+      <stop offset="0.5" stop-color="#5B6BE8"/>
+      <stop offset="1" stop-color="#00B4D8"/>
+      <animate attributeName="x1" values="0;0.5;0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.4;1" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="240" fill="url(#bg)"/>
+
+  <circle cx="1130" cy="30" r="190" fill="#ffffff" opacity="0.07">
+    <animate attributeName="cy" values="30;10;30" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="230" r="160" fill="#ffffff" opacity="0.06">
+    <animate attributeName="cy" values="230;205;230" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <path d="M0 178 C 220 118, 380 238, 640 188 C 900 138, 1080 218, 1280 168 L1280 240 L0 240 Z" fill="#0a0c1c" opacity="0.22"/>
+
+  <rect width="1280" height="240" fill="url(#shine)"/>
+
+  <text x="640" y="112" text-anchor="middle" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="0.5">Hi, I'm Aria</text>
+  <text x="640" y="156" text-anchor="middle" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="19" font-weight="400" fill="#ffffff" fill-opacity="0.88" letter-spacing="0.6">Software &amp; Web Developer  •  Graphic Designer &amp; Editor</text>
+  <text x="640" y="190" text-anchor="middle" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="15" font-weight="400" fill="#ffffff" fill-opacity="0.6" letter-spacing="0.4">Rust · C# · Go · Python · JavaScript · TypeScript</text>
+</svg>
