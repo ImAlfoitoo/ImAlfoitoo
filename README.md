@@ -6,7 +6,7 @@
 <h3 align="center">منم الفویم | توسعه‌دهنده نرم‌افزار و وب | گرافیست و ادیتور 👾👨‍💻</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ImAlfoitoo&label=bazdid&color=6C5CE7&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=ImAlfoitoo&label=Views&color=6C5CE7&style=flat" alt="profile views" />
   <img src="https://img.shields.io/github/followers/ImAlfoitoo?style=flat&color=6C5CE7&label=Followers" alt="followers" />
   <img src="https://img.shields.io/github/stars/ImAlfoitoo?style=flat&color=00B4D8&label=Stars" alt="stars" />
 </p>
@@ -35,11 +35,6 @@
 ### 📊 وضعیت من در گیت‌هاب
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ImAlfoitoo&theme=tokyonight" alt="profile details" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ImAlfoitoo&theme=tokyonight" alt="repos per language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ImAlfoitoo&theme=tokyonight" alt="most commit language" />
 </p>
 
 <p align="center">
