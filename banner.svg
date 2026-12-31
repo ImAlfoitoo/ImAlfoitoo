@@ -1,38 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0F172A"/>
-      <stop offset="0.45" stop-color="#312E81"/>
-      <stop offset="1" stop-color="#0E7490"/>
-      <animate attributeName="x1" values="0;0.35;0" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1;0.65;1" dur="14s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#090E1A"/>
+      <stop offset="0.48" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0E4F6E"/>
+      <animate attributeName="x1" values="0;0.3;0" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.7;1" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.11"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-      <animate attributeName="x1" values="-1;1" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;2" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x1" values="-1;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.1"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#38BDF8" fill-opacity="0.18"/>
     </pattern>
   </defs>
 
   <rect width="1280" height="260" rx="18" fill="url(#bg)"/>
-  <rect width="1280" height="260" rx="18" fill="url(#dots)"/>
+  <rect width="1280" height="260" rx="18" fill="url(#grid)"/>
 
-  <circle cx="1110" cy="40" r="210" fill="#38BDF8" opacity="0.09">
-    <animate attributeName="cy" values="40;20;40" dur="8s" repeatCount="indefinite"/>
+  <circle cx="1115" cy="42" r="220" fill="#38BDF8" opacity="0.09">
+    <animate attributeName="cy" values="42;22;42" dur="9s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="160" cy="245" r="180" fill="#818CF8" opacity="0.1">
-    <animate attributeName="cy" values="245;220;245" dur="10s" repeatCount="indefinite"/>
+  <circle cx="155" cy="240" r="190" fill="#818CF8" opacity="0.11">
+    <animate attributeName="cy" values="240;214;240" dur="11s" repeatCount="indefinite"/>
   </circle>
 
-  <path d="M0 198 C 260 144, 440 248, 700 202 C 940 160, 1100 226, 1280 184 L1280 260 L0 260 Z" fill="#020617" opacity="0.28"/>
+  <path d="M0 202 C 280 150, 460 246, 720 200 C 950 158, 1110 222, 1280 182 L1280 260 L0 260 Z" fill="#020617" opacity="0.34"/>
   <rect width="1280" height="260" rx="18" fill="url(#shine)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="258.5" rx="17.5" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5"/>
 
-  <text x="640" y="106" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="0.4">Aria · ImAlfoitoo</text>
-  <text x="640" y="152" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="500" fill="#E0F2FE" fill-opacity="0.92" letter-spacing="0.4">Full-Stack Serverless Engineer  ·  AI &amp; Telegram Mini Apps  ·  UI/UX &amp; Motion</text>
-  <text x="640" y="192" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14.5" font-weight="500" fill="#BAE6FD" fill-opacity="0.78" letter-spacing="0.5">TypeScript · Python · Cloudflare Workers &amp; D1 · React &amp; Vite · FFmpeg · Playwright · After Effects</text>
+  <text x="640" y="96" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="0.4">Aria · ImAlfoitoo</text>
+  <rect x="440" y="114" width="400" height="2" rx="1" fill="url(#accent)"/>
+  <text x="640" y="150" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600" fill="#E0F2FE" fill-opacity="0.94" letter-spacing="0.35">Full-Stack &amp; Edge Engineer  ·  AI Agents &amp; Telegram Mini Apps  ·  UI/UX &amp; Motion</text>
+  <text x="640" y="188" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#BAE6FD" fill-opacity="0.82" letter-spacing="0.45">TypeScript · Python · Rust (FFI) · Cloudflare Workers &amp; D1 · ONNX / TinyASR · Docker · React &amp; Vite · After Effects</text>
 </svg>

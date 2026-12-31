@@ -1,0 +1,44 @@
+name: Daily Profile Pulse
+
+on:
+  schedule:
+    # Runs every day at 05:30 UTC (09:00 AM Tehran time)
+    - cron: "30 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-profile-pulse
+  cancel-in-progress: false
+
+jobs:
+  refresh-pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh live GitHub profile metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile_pulse.py
+
+      - name: Commit and push updated pulse
+        run: |
+          git config user.name "Aria"
+          git config user.email "mahdiyarpurizdian@gmail.com"
+          if [ -n "$(git status --porcelain README.md data/pulse.json)" ]; then
+            DATE=$(date -u +%Y-%m-%d)
+            git add README.md data/pulse.json
+            git commit -m "chore(pulse): daily profile metrics refresh (${DATE})"
+            git push
+          else
+            echo "No changes to commit."
+          fi
