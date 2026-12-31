@@ -1,15 +1,15 @@
 {
   "owner": "ImAlfoitoo",
-  "updated_utc": "2026-12-31 10:47 UTC",
-  "updated_tehran": "2026-12-31 14:17 IRST",
+  "updated_utc": "2026-12-31 10:49 UTC",
+  "updated_tehran": "2026-12-31 14:19 IRST",
   "date_utc": "2026-12-31",
   "api_status": "live",
   "public_repos": 2,
   "followers": 0,
   "total_stars": 1,
   "languages": [
-    "Python",
-    "HTML"
+    "HTML",
+    "Python"
   ],
   "latest_chanteh_commit": {
     "sha": "da54eb5",
@@ -19,18 +19,18 @@
   },
   "repos": [
     {
+      "name": "ImAlfoitoo",
+      "language": "HTML",
+      "stars": 1,
+      "pushed_at": "2026-12-31T10:47:58Z",
+      "url": "https://github.com/ImAlfoitoo/ImAlfoitoo"
+    },
+    {
       "name": "Chanteh",
       "language": "Python",
       "stars": 0,
       "pushed_at": "2026-12-31T10:44:58Z",
       "url": "https://github.com/ImAlfoitoo/Chanteh"
-    },
-    {
-      "name": "ImAlfoitoo",
-      "language": "HTML",
-      "stars": 1,
-      "pushed_at": "2026-12-30T21:30:03Z",
-      "url": "https://github.com/ImAlfoitoo/ImAlfoitoo"
     }
   ],
   "daily_note": "On 4 GB RAM / 2 vCPU Linux servers, setting `MALLOC_ARENA_MAX=2` plus periodic `malloc_trim(0)` prevents glibc arena fragmentation after ONNX/Whisper workloads."
