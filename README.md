@@ -83,10 +83,10 @@ I'm **Aria (`ImAlfoitoo`)** — a full-stack & edge engineer, AI automation buil
 <!-- DAILY-PULSE:START -->
 | Metric | Live Snapshot |
 | --- | --- |
-| **Last Refreshed** | `2026-12-31 14:19 IRST` · `2026-12-31 10:49 UTC` |
-| **Public Repositories / Stars** | `2` public repos · `1` total stars |
-| **Latest `Chanteh` Commit** | [`da54eb5`](https://github.com/ImAlfoitoo/Chanteh/commit/da54eb590fa495c774645b217fa0ae5e7d9c51dc) · docs(readme): document native Rust TinyASR, pyoxipng/mozjpeg &… (2026-12-31) |
-| **Active Public Languages** | `HTML · Python` |
+| **Last Refreshed** | `2027-01-01 17:23 IRST` · `2027-01-01 13:53 UTC` |
+| **Public Repositories / Stars** | `2` public repos · `2` total stars |
+| **Latest `Chanteh` Commit** | [`4e2acd5`](https://github.com/ImAlfoitoo/Chanteh/commit/4e2acd587d19efc9ed2dd37fddd4396565f711ba) · feat: tune Chanteh for GCP 4vCPU/6GB, overhaul music, dual-pack… (2026-12-31) |
+| **Active Public Languages** | `Python · HTML` |
 | **Daily Engineering Note** | On 4 GB RAM / 2 vCPU Linux servers, setting `MALLOC_ARENA_MAX=2` plus periodic `malloc_trim(0)` prevents glibc arena fragmentation after ONNX/Whisper workloads. |
 
 <sub>Automatically refreshed daily at 05:30 UTC (09:00 Tehran) via GitHub Actions.</sub>

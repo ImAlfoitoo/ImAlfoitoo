@@ -1,36 +1,36 @@
 {
   "owner": "ImAlfoitoo",
-  "updated_utc": "2026-12-31 10:49 UTC",
-  "updated_tehran": "2026-12-31 14:19 IRST",
-  "date_utc": "2026-12-31",
+  "updated_utc": "2027-01-01 13:53 UTC",
+  "updated_tehran": "2027-01-01 17:23 IRST",
+  "date_utc": "2027-01-01",
   "api_status": "live",
   "public_repos": 2,
   "followers": 0,
-  "total_stars": 1,
+  "total_stars": 2,
   "languages": [
-    "HTML",
-    "Python"
+    "Python",
+    "HTML"
   ],
   "latest_chanteh_commit": {
-    "sha": "da54eb5",
-    "message": "docs(readme): document native Rust TinyASR, pyoxipng/mozjpeg & 4GB Lightsail architecture",
+    "sha": "4e2acd5",
+    "message": "feat: tune Chanteh for GCP 4vCPU/6GB, overhaul music, dual-pack TinyASR & full security audit",
     "date": "2026-12-31",
-    "url": "https://github.com/ImAlfoitoo/Chanteh/commit/da54eb590fa495c774645b217fa0ae5e7d9c51dc"
+    "url": "https://github.com/ImAlfoitoo/Chanteh/commit/4e2acd587d19efc9ed2dd37fddd4396565f711ba"
   },
   "repos": [
+    {
+      "name": "Chanteh",
+      "language": "Python",
+      "stars": 1,
+      "pushed_at": "2026-12-31T12:06:47Z",
+      "url": "https://github.com/ImAlfoitoo/Chanteh"
+    },
     {
       "name": "ImAlfoitoo",
       "language": "HTML",
       "stars": 1,
-      "pushed_at": "2026-12-31T10:47:58Z",
+      "pushed_at": "2026-12-31T10:49:46Z",
       "url": "https://github.com/ImAlfoitoo/ImAlfoitoo"
-    },
-    {
-      "name": "Chanteh",
-      "language": "Python",
-      "stars": 0,
-      "pushed_at": "2026-12-31T10:44:58Z",
-      "url": "https://github.com/ImAlfoitoo/Chanteh"
     }
   ],
   "daily_note": "On 4 GB RAM / 2 vCPU Linux servers, setting `MALLOC_ARENA_MAX=2` plus periodic `malloc_trim(0)` prevents glibc arena fragmentation after ONNX/Whisper workloads."
