@@ -1,15 +1,15 @@
 {
   "owner": "ImAlfoitoo",
-  "updated_utc": "2027-01-01 13:53 UTC",
-  "updated_tehran": "2027-01-01 17:23 IRST",
-  "date_utc": "2027-01-01",
+  "updated_utc": "2027-01-02 12:33 UTC",
+  "updated_tehran": "2027-01-02 16:03 IRST",
+  "date_utc": "2027-01-02",
   "api_status": "live",
   "public_repos": 2,
   "followers": 0,
   "total_stars": 2,
   "languages": [
-    "Python",
-    "HTML"
+    "HTML",
+    "Python"
   ],
   "latest_chanteh_commit": {
     "sha": "4e2acd5",
@@ -19,19 +19,19 @@
   },
   "repos": [
     {
+      "name": "ImAlfoitoo",
+      "language": "HTML",
+      "stars": 1,
+      "pushed_at": "2027-01-01T13:53:32Z",
+      "url": "https://github.com/ImAlfoitoo/ImAlfoitoo"
+    },
+    {
       "name": "Chanteh",
       "language": "Python",
       "stars": 1,
       "pushed_at": "2026-12-31T12:06:47Z",
       "url": "https://github.com/ImAlfoitoo/Chanteh"
-    },
-    {
-      "name": "ImAlfoitoo",
-      "language": "HTML",
-      "stars": 1,
-      "pushed_at": "2026-12-31T10:49:46Z",
-      "url": "https://github.com/ImAlfoitoo/ImAlfoitoo"
     }
   ],
-  "daily_note": "On 4 GB RAM / 2 vCPU Linux servers, setting `MALLOC_ARENA_MAX=2` plus periodic `malloc_trim(0)` prevents glibc arena fragmentation after ONNX/Whisper workloads."
+  "daily_note": "Cloudflare Workers + D1 atomic SQL updates with idempotency keys eliminate double-spend races on Telegram Mini App wallet and checkout flows."
 }

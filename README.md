@@ -83,11 +83,11 @@ I'm **Aria (`ImAlfoitoo`)** — a full-stack & edge engineer, AI automation buil
 <!-- DAILY-PULSE:START -->
 | Metric | Live Snapshot |
 | --- | --- |
-| **Last Refreshed** | `2027-01-01 17:23 IRST` · `2027-01-01 13:53 UTC` |
+| **Last Refreshed** | `2027-01-02 16:03 IRST` · `2027-01-02 12:33 UTC` |
 | **Public Repositories / Stars** | `2` public repos · `2` total stars |
 | **Latest `Chanteh` Commit** | [`4e2acd5`](https://github.com/ImAlfoitoo/Chanteh/commit/4e2acd587d19efc9ed2dd37fddd4396565f711ba) · feat: tune Chanteh for GCP 4vCPU/6GB, overhaul music, dual-pack… (2026-12-31) |
-| **Active Public Languages** | `Python · HTML` |
-| **Daily Engineering Note** | On 4 GB RAM / 2 vCPU Linux servers, setting `MALLOC_ARENA_MAX=2` plus periodic `malloc_trim(0)` prevents glibc arena fragmentation after ONNX/Whisper workloads. |
+| **Active Public Languages** | `HTML · Python` |
+| **Daily Engineering Note** | Cloudflare Workers + D1 atomic SQL updates with idempotency keys eliminate double-spend races on Telegram Mini App wallet and checkout flows. |
 
 <sub>Automatically refreshed daily at 05:30 UTC (09:00 Tehran) via GitHub Actions.</sub>
 <!-- DAILY-PULSE:END -->
